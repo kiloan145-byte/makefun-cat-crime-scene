@@ -1,12 +1,14 @@
 """Entry for the make.fun bounty "Cat Crime Scene: Wordless Comedy".
 
-Writes one square 1024x1024 picture to /output/entry.png: a proud house cat
-sitting beside an overturned flowerpot, chin lifted, one paw resting on the
-pot, a leaf on its head and muddy paw prints leading straight to it. No
-words anywhere: the gag carries itself. The artwork (generated with Muse
-Image 2) is embedded as base64 in entry_image.py, so the run needs nothing
-outside this repository. The bytes are JPEG, which the bounty gate accepts
-for /output/entry.png alongside PNG; JPEG keeps this detailed illustration
+Writes one square 1024x1024 picture to /output/entry.png: a guilty orange
+tabby caught inside a complete white chalk outline of itself, plant draped
+over its head like a wig, one muddy paw raised, paw prints leading straight
+to it, and the overturned flowerpot chalk-outlined beside it among plain
+yellow evidence cones and flags. No words, letters or numbers anywhere:
+the gag carries itself. The artwork (generated with Muse Image 2) is
+embedded as base64 in entry_image.py, so the run needs nothing outside
+this repository. The bytes are JPEG, which the bounty gate accepts for
+/output/entry.png alongside PNG; JPEG keeps this detailed illustration
 far under the 1 MiB gate, where a lossless PNG of it would not fit.
 """
 
