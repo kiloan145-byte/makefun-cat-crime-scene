@@ -9,6 +9,14 @@ bounty "Cat Crime Scene: Wordless Comedy": one square, wordless picture of a
 house cat sitting proudly beside an overturned flowerpot, as if nothing
 happened.
 
+A chubby orange tabby sits upright like royalty, chin lifted and eyes
+half-closed in smug innocence, one paw resting possessively on the fallen
+terracotta pot. Soil fans across the floorboards, the plant flops out
+beside it, muddy paw prints lead straight to the culprit, a single leaf
+sits on the cat's head like a tiny hat, and a white chalk outline rings
+the pot. No words, no lettering: the evidence speaks for itself, and the
+cat is saying nothing.
+
 The artwork was generated with Muse Image 2 and is embedded in
 `entry_image.py` as base64. Running the entry writes the 1024x1024 picture to
 `/output/entry.png`:
